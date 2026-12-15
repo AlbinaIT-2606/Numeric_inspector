@@ -135,11 +135,11 @@ In 64 bits the same value is `0xFFFFFFFFFFFFFFDB`. The highest bit is the sign b
 
 **Registers after loading values from memory**
 
-![Registers after loading](docs/screenshots/registers_loaded.png)
+![Registers after loading](docs/screenshots/registers_loaded.jpg)
 
 **Memory after storing values in `.bss`**
 
-![Memory after storing](docs/screenshots/memory_stored.png)
+![Memory after storing](docs/screenshots/memory_stored.jpg)
 
 ---
 
