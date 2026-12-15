@@ -95,8 +95,6 @@ In 64 bits the same value is `0xFFFFFFFFFFFFFFDB`. The highest bit is the sign b
 |---|---|---|---|---|---|---|---|---|
 | Byte | `88` | `77` | `66` | `55` | `44` | `33` | `22` | `11` |
 
-![Little-endian bytes of qword_value](docs/screenshots/05_little_endian.png)
-
 ---
 
 ## D. Implementation and Results
@@ -137,19 +135,11 @@ In 64 bits the same value is `0xFFFFFFFFFFFFFFDB`. The highest bit is the sign b
 
 **Registers after loading values from memory**
 
-![Registers after loading](docs/screenshots/01_registers_loaded.png)
+![Registers after loading](docs/screenshots/registers_loaded.png)
 
 **Memory after storing values in `.bss`**
 
-![Memory after storing](docs/screenshots/02_memory_stored.png)
-
-**Division result (`rax` = quotient, `rdx` = remainder)**
-
-![Division result](docs/screenshots/03_division.png)
-
-**All results, including the negative result -29**
-
-![All results](docs/screenshots/04_results_negative.png)
+![Memory after storing](docs/screenshots/memory_stored.png)
 
 ---
 
